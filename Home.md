@@ -1,8 +1,7 @@
 # Welcome to the EAS 503 - Projects wiki!
 
 ## Table of Contents
-* [2010 Chicago Energy Data - District and Community Area Level Analysis](http://nbviewer.jupyter.org/github/ubdsgroup/eas503projects/blob/fa2c0f9938cb1c1e01b2fab031f62ba6a1137447/projects/group1/FinalEAS503Dashboard.ipynb)
-![ii](http://nbviewer.jupyter.org/github/ubdsgroup/eas503projects/blob/fa2c0f9938cb1c1e01b2fab031f62ba6a1137447/projects/group1/FinalEAS503Dashboard.ipynb)
+* [2010 Chicago Energy Data - District and Community Area Level Analysis](http://nbviewer.jupyter.org/github/ubdsgroup/eas503projects/blob/fa2c0f9938cb1c1e01b2fab031f62ba6a1137447/projects/group1/FinalEAS503Dashboard.ipynb)![Figure 1](http://nbviewer.jupyter.org/github/ubdsgroup/eas503projects/blob/fa2c0f9938cb1c1e01b2fab031f62ba6a1137447/projects/group1/FinalEAS503Dashboard.ipynb)
 * [NYPD Motor Vehicle Collisions](http://nbviewer.jupyter.org/github/ubdsgroup/eas503projects/blob/fa2c0f9938cb1c1e01b2fab031f62ba6a1137447/projects/group2/Group_2_Final_Project.ipynb)
 * [Chicago Food Inspections](http://nbviewer.jupyter.org/github/ubdsgroup/eas503projects/blob/fa2c0f9938cb1c1e01b2fab031f62ba6a1137447/projects/group3/FOOD_INSPECTION_FINAL.ipynb)
 * [Chicago Taxi Trips](http://nbviewer.jupyter.org/github/ubdsgroup/eas503projects/blob/fa2c0f9938cb1c1e01b2fab031f62ba6a1137447/projects/group4/Final_Chicago.ipynb)
